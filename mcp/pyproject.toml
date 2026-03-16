@@ -1,0 +1,9 @@
+[project]
+name = "uavled-agent"
+version = "0.1.0"
+description = "UAVLED Agent — 自然语言控制 LED 灯效"
+requires-python = ">=3.9"
+dependencies = [
+    "mcp>=1.0.0",
+    "bleak>=0.22.0",
+]

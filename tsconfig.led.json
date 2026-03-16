@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "module": "none",
+    "strict": true,
+    "noEmit": false,
+    "outDir": "./out",
+    "declaration": false,
+    "lib": [],
+    "skipLibCheck": true,
+    "noLib": true
+  },
+  "include": ["ledjs/lib/ledjs.d.ts"]
+}

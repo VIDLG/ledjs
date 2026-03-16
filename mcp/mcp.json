@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "uavled": {
+      "command": "D:/python/python.exe",
+      "args": ["D:/msys64/home/clf20/tmp/esp/ledjs/mcp/mcp_server.py"]
+    }
+  }
+}
